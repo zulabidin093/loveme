@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+loveme/__init__.py
+loveme.egg-info/PKG-INFO
+loveme.egg-info/SOURCES.txt
+loveme.egg-info/dependency_links.txt
+loveme.egg-info/top_level.txt

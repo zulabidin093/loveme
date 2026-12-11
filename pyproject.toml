@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loveme"
+version = "0.5.3"
+description = "loveme is a fast automated file manager for Android. Move, restore, search and clean files by extension with size, duplicate handling and undo."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+  {name = "Zain Ul Abidin"}
+]
+keywords = ["file manager", "android", "termux", "cleanup", "loveme", "automation", "search"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://pypi.org/project/loveme/"
+Repository = "https://github.com/zulabidin093/loveme"
